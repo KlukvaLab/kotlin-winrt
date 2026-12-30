@@ -59,6 +59,8 @@ include(
     ":winui-gallery:code-document",
     ":winui-gallery:models",
     ":winui-gallery:resources",
+    ":platforms:windows",
+    ":platforms:linux",
 )
 
 apply(from = "gradle/compiler-variants.settings.gradle.kts")
