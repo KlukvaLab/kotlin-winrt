@@ -14,7 +14,7 @@ public object WinRTPlatform {
     /**
      * Fails fast when a caller attempts to use the Windows-only backend.
      */
-    public fun ensureAvailable(): Nothing {
+    public fun ensureAvailable(): Unit {
         throw UnsupportedOperationException(
             "WinRT and WinUI are Windows-only. Select the Linux UI backend instead."
         )
